@@ -6,8 +6,8 @@ A React app showcasing a student directory with reusable components, nested list
 - StudentCard: Reusable component displaying student information with nested skill lists and status badges
 
 ## Links
-- **GitHub Repository:** [your-github-link]
-- **Live Website:** [your-deployment-link]
+- **GitHub Repository:** https://github.com/SHABAB0110/student-directory.git
+- **Live Website:** https://fanciful-fudge-52a11b.netlify.app/
 
 ## Run Locally
 1. Clone the repository
